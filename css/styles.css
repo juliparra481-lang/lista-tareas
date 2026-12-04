@@ -55,13 +55,46 @@ input {
     padding: 10px;
 }
 
+
 button {
-    padding: 10px;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 6px;
     cursor: pointer;
+    color: white;
 }
 
-#error {
-    color: red;
+#agregar {
+    background-color: #2563eb;
+}
+
+.completar {
+    background-color: #16a34a;
+}
+
+.eliminar {
+    background-color: #dc2626;
+}
+
+#lista-tareas {
+    list-style: none;
+    padding: 0;
+    margin-top: 25px;
+}
+
+#lista-tareas li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px;
+    margin-bottom: 12px;
+    background-color: #f5f5f5;
+    border-radius: 8px;
+}
+
+#lista-tareas li span {
+    flex: 1;
+    overflow-wrap: anywhere;
 }
 
 #lista-tareas li.completada {
@@ -72,6 +105,19 @@ button {
     text-decoration: line-through;
     color: gray;
 }
+
+#agregar:hover {
+    background-color: #1d4ed8;
+}
+
+.completar:hover {
+    background-color: #15803d;
+}
+
+.eliminar:hover {
+    background-color: #b91c1c;
+}
+
 
 @media (max-width: 480px) {
     body {

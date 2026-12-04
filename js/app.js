@@ -12,7 +12,6 @@ const barraProgreso = document.querySelector("#barra-progreso");
 const porcentaje = document.querySelector("#porcentaje");
 
 const mensajeVacio = document.createElement("p");
-
 mensajeVacio.textContent = "No hay tareas registradas";
 
 listaTareas.append(mensajeVacio);
